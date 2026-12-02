@@ -35,8 +35,6 @@ Designed around a normalized relational schema utilizing primary and foreign key
 
 ## Screenshots
 
-_(Add 2–3 screenshots inside `docs/screenshots/` and update the paths below)_
-
 |              Role Login              |         Course & Schedule Manager          |                Enrollment View                 |
 | :----------------------------------: | :----------------------------------------: | :--------------------------------------------: |
 | ![Login](docs/screenshots/login.PNG) | ![Schedule](docs/screenshots/schedule.PNG) | ![Enrollment](docs/screenshots/enrollment.PNG) |
