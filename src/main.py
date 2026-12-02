@@ -7,9 +7,9 @@ import dbmaterias
 import dbhorarios
 import dbcarreras
 import dbaulas
-import dbalumnos
+import database.dbcon.dbalumnos as dbalumnos
 import dbmaestros
-import dbgrupos
+import School.database.dbcon.dbgrupos as dbgrupos
 import dbplaneacion
 
 def access():
