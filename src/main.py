@@ -1,16 +1,25 @@
+import sys
+from pathlib import Path
+
+# Add the parent directory (project/) to Python's search path
+root_dir = Path(__file__).resolve().parent.parent
+print(root_dir)
+sys.path.append(str(root_dir))
+
+
 import tkinter as tk
 from tkinter import ttk
-import conexion as con
+from src import conexion as con
 from PIL import ImageTk, Image
-import dbusuarios
-import dbmaterias
-import dbhorarios
-import dbcarreras
-import dbaulas
+import database.dbcon.dbusuarios as dbusuarios
+import database.dbcon.dbmaterias as dbmaterias
+import database.dbcon.dbhorarios as dbhorarios
+import database.dbcon.dbcarreras as dbcarreras
+import database.dbcon.dbaulas as dbaulas
 import database.dbcon.dbalumnos as dbalumnos
-import dbmaestros
-import School.database.dbcon.dbgrupos as dbgrupos
-import dbplaneacion
+import database.dbcon.dbmaestros as dbmaestros
+import database.dbcon.dbgrupos as dbgrupos
+import database.dbcon.dbplaneacion as dbplaneacion
 
 def access():
     user = txUser.get()
@@ -102,7 +111,7 @@ root.title("Control Escolar")
 image_frame = tk.Frame(root)
 image_frame.pack(side=tk.RIGHT, padx=10)
 
-image = (Image.open('School/docs/cuceis.png'))
+image = (Image.open('docs/cuceis.png'))
 resized = image.resize((500,200))
 new_image = ImageTk.PhotoImage(resized)
 

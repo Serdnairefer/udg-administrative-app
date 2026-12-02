@@ -1,5 +1,5 @@
-import conexion as con
-import usuarios as users
+import src.conexion as con
+import src.usuarios as users
 
 class dbUsuario:
     def __init__(self) -> None:

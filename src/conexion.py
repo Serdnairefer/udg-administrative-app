@@ -1,12 +1,14 @@
 import mysql.connector
-import config as env
+import os
+from dotenv import load_dotenv
+load_dotenv()
 
 class conexion:
     def  __init__(self) -> None:
-        self.user=env.DB_USER
-        self.host=env.DB_HOST
-        self.password=env.DB_PASSWORD
-        self.database=env.DB_NAME
+        self.user=os.getenv("DB_USER")
+        self.host=os.getenv("DB_HOST")
+        self.password=os.getenv("DB_PASSWORD")
+        self.database=os.getenv("DB_NAME")
 
     def open(self):
         self.connect = mysql.connector.connect(
