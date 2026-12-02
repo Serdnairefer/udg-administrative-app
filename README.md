@@ -7,7 +7,7 @@ A desktop administrative application built with **Python (Tkinter)** and **MySQL
 - **Language:** Python 3
 - **GUI Framework:** Tkinter
 - **Database:** MySQL (Relational Database Management System)
-- **Database Connector:** `mysql-connector-python` _(update if using PyMySQL / SQLAlchemy)_
+- **Database Connector:** `mysql-connector-python`
 
 ## Key Features
 
