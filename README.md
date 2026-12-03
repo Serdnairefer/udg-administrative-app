@@ -50,6 +50,6 @@ Designed around a normalized relational schema utilizing primary and foreign key
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/udg-admin-system.git](https://github.com/your-username/udg-admin-system.git)
+   git clone [https://github.com/Serdnairefer/udg-administrative-app.git](https://github.com/Serdnairefer/udg-administrative-app.git)
    cd udg-admin-system
    ```
